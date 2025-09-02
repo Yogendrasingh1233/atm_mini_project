@@ -1,4 +1,4 @@
-# ATM MINI PROJECT by Sarthak
+# ATM MINI PROJECT by YOGENDRA 
 
 import numpy as np
 import time
