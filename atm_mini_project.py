@@ -1,9 +1,9 @@
-# ATM MINI PROJECT by YOGENDRA 
+# ATM MINI PROJECT by YOGENDRA SINGH 
 
 import numpy as np
 import time
 
-user=np.array(['Sarthak','Pranit'])  #User id
+user=np.array(['Yogendra','Happy'])  #User id
 pin=np.array([2284,2297])    #Passwords
 bal=np.array([10000,20000])  #Account Balance
 ac=np.array([357,378])   #A/C No
@@ -26,7 +26,7 @@ if u==user[0] and p==pin[0] and a==ac[0]:
     print("\n")
     print("***************************************")
     print("*                                     *")
-    print("*****WELCOME SARTHAK TO ATM SYSTEM*****")                                    
+    print("*****WELCOME YOGENDRA TO ATM SYSTEM*****")                                    
     print("*                                     *")
     print("***************************************")
     print("\n   How can we Help You:")
@@ -89,7 +89,7 @@ elif u==user[1]and p==pin[1]and a==ac[1]:
     print("\n")
     print("**************************************")
     print("*                                    *")
-    print("*****WELCOME PRANIT TO ATM SYSTEM*****")                                    
+    print("*****WELCOME HAPPY TO ATM SYSTEM*****")                                    
     print("*                                    *")
     print("**************************************")
     print("\n   How can we Help You:")
